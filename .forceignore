@@ -1,0 +1,6 @@
+.git
+.gitignore
+.sf
+.sfdx
+local.settings.json
+*.log
